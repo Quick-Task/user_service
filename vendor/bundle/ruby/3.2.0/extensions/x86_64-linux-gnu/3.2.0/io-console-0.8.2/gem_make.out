@@ -16,16 +16,16 @@ checking for ttyname_r()... yes
 creating Makefile
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/io-console-0.8.2/ext/io/console
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-skuone sitelibdir\=./.gem.20260411-6732-skuone clean
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-avkmj3 sitelibdir\=./.gem.20260411-24068-avkmj3 clean
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/io-console-0.8.2/ext/io/console
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-skuone sitelibdir\=./.gem.20260411-6732-skuone
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-avkmj3 sitelibdir\=./.gem.20260411-24068-avkmj3
 compiling console.c
 linking shared-object io/console.so
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/io-console-0.8.2/ext/io/console
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-skuone sitelibdir\=./.gem.20260411-6732-skuone install
-/usr/bin/install -c -m 0755 console.so ./.gem.20260411-6732-skuone/io
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-avkmj3 sitelibdir\=./.gem.20260411-24068-avkmj3 install
+/usr/bin/install -c -m 0755 console.so ./.gem.20260411-24068-avkmj3/io
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/io-console-0.8.2/ext/io/console
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-skuone sitelibdir\=./.gem.20260411-6732-skuone clean
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-avkmj3 sitelibdir\=./.gem.20260411-24068-avkmj3 clean

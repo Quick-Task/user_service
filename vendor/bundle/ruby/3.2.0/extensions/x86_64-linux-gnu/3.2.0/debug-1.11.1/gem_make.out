@@ -3,17 +3,17 @@ current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby
 creating Makefile
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-qhulru sitelibdir\=./.gem.20260411-6732-qhulru clean
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-67e31i sitelibdir\=./.gem.20260411-24068-67e31i clean
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-qhulru sitelibdir\=./.gem.20260411-6732-qhulru
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-67e31i sitelibdir\=./.gem.20260411-24068-67e31i
 compiling debug.c
 compiling iseq_collector.c
 linking shared-object debug/debug.so
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-qhulru sitelibdir\=./.gem.20260411-6732-qhulru install
-/usr/bin/install -c -m 0755 debug.so ./.gem.20260411-6732-qhulru/debug
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-67e31i sitelibdir\=./.gem.20260411-24068-67e31i install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20260411-24068-67e31i/debug
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-qhulru sitelibdir\=./.gem.20260411-6732-qhulru clean
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-67e31i sitelibdir\=./.gem.20260411-24068-67e31i clean

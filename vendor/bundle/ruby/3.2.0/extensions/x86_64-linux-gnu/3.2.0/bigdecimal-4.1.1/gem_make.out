@@ -23,17 +23,17 @@ checking for RUBY_TYPED_EMBEDDABLE in ruby.h... no
 creating Makefile
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/bigdecimal-4.1.1/ext/bigdecimal
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-d4db6j sitelibdir\=./.gem.20260411-6732-d4db6j clean
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-l26efa sitelibdir\=./.gem.20260411-24068-l26efa clean
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/bigdecimal-4.1.1/ext/bigdecimal
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-d4db6j sitelibdir\=./.gem.20260411-6732-d4db6j
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-l26efa sitelibdir\=./.gem.20260411-24068-l26efa
 compiling bigdecimal.c
 compiling missing.c
 linking shared-object bigdecimal.so
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/bigdecimal-4.1.1/ext/bigdecimal
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-d4db6j sitelibdir\=./.gem.20260411-6732-d4db6j install
-/usr/bin/install -c -m 0755 bigdecimal.so ./.gem.20260411-6732-d4db6j
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-l26efa sitelibdir\=./.gem.20260411-24068-l26efa install
+/usr/bin/install -c -m 0755 bigdecimal.so ./.gem.20260411-24068-l26efa
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/bigdecimal-4.1.1/ext/bigdecimal
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-d4db6j sitelibdir\=./.gem.20260411-6732-d4db6j clean
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-l26efa sitelibdir\=./.gem.20260411-24068-l26efa clean

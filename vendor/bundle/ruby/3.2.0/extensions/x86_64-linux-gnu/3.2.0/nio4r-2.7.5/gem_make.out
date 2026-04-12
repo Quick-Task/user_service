@@ -13,10 +13,10 @@ checking for sys/resource.h... yes
 creating Makefile
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/nio4r-2.7.5/ext/nio4r
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-8xb1pi sitelibdir\=./.gem.20260411-6732-8xb1pi clean
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-bqjvcp sitelibdir\=./.gem.20260411-24068-bqjvcp clean
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/nio4r-2.7.5/ext/nio4r
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-8xb1pi sitelibdir\=./.gem.20260411-6732-8xb1pi
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-bqjvcp sitelibdir\=./.gem.20260411-24068-bqjvcp
 compiling bytebuffer.c
 compiling monitor.c
 compiling nio4r_ext.c
@@ -46,8 +46,8 @@ selector.c:525:5: warning: ignoring return value of ‘write’ declared with at
 linking shared-object nio4r_ext.so
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/nio4r-2.7.5/ext/nio4r
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-8xb1pi sitelibdir\=./.gem.20260411-6732-8xb1pi install
-/usr/bin/install -c -m 0755 nio4r_ext.so ./.gem.20260411-6732-8xb1pi
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-bqjvcp sitelibdir\=./.gem.20260411-24068-bqjvcp install
+/usr/bin/install -c -m 0755 nio4r_ext.so ./.gem.20260411-24068-bqjvcp
 
 current directory: /home/juan-martin/TallerArqui/user_service/vendor/bundle/ruby/3.2.0/gems/nio4r-2.7.5/ext/nio4r
-make DESTDIR\= sitearchdir\=./.gem.20260411-6732-8xb1pi sitelibdir\=./.gem.20260411-6732-8xb1pi clean
+make DESTDIR\= sitearchdir\=./.gem.20260411-24068-bqjvcp sitelibdir\=./.gem.20260411-24068-bqjvcp clean

@@ -21,8 +21,13 @@ default: &default
 
 
 development:
-  <<: *default
+  adapter: postgresql
+  encoding: unicode
   database: user_service_development
+  username: juan-martin
+  password: 1234
+  host: localhost
+  port: 5432
 
   # The specified database role being used to connect to PostgreSQL.
   # To create additional roles in PostgreSQL see `$ createuser --help`.
