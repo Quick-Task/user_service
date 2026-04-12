@@ -31,12 +31,12 @@ user_service/
 ├── config/
 ├── db/
 ├── grpc/
-│   ├── protos/
-│   │   └── user.proto
-│   ├── user_pb.rb
-│   ├── user_services_pb.rb
-│   ├── user_server.rb
-│   └── test_client.rb
+│ ├── protos/
+│ │ └── user.proto
+│ ├── user_pb.rb
+│ ├── user_services_pb.rb
+│ ├── user_server.rb
+│ └── test_client.rb
 ├── Gemfile
 └── README.md
 
