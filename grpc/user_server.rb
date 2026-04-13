@@ -1,5 +1,6 @@
 require 'grpc'
 require_relative 'user_services_pb'
+require_relative 'user_pb'
 
 # cargar entorno Rails
 require_relative '../config/environment'

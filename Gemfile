@@ -42,6 +42,10 @@ gem 'bcrypt', '~> 3.1.7'
 gem 'grpc'
 gem 'grpc-tools'
 
+# SQL Server
+gem 'activerecord-sqlserver-adapter'
+gem 'tiny_tds'
+
 # Protocol Buffers
 gem 'google-protobuf'
 
