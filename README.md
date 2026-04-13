@@ -2,33 +2,56 @@
 
 ## Descripción
 
-Microservicio encargado de la gestión de usuarios. Permite crear y
-consultar usuarios mediante REST y gRPC.
+Servicio encargado de la gestión de usuarios, incluyendo registro y
+consulta.
 
-## Tecnologías
+## Tecnologías utilizadas
 
 -   Ruby on Rails
--   gRPC
 -   SQL Server
--   Docker
+-   gRPC
 
-## Endpoints
+## Arquitectura
 
-### Crear usuario
-
-POST /users
-
-Ejemplo: curl -X POST http://localhost:3000/users\
--H "Content-Type: application/json"\
--d
-'{"name":"Juan","email":"juan@test.com","password":"123456","role":"user"}'
-
-### Listar usuarios
-
-GET /users
-
-Ejemplo: curl http://localhost:3000/users
+Este servicio forma parte de una arquitectura de microservicios. Se
+comunica con otros servicios mediante HTTP (REST) y gRPC según el caso,
+y se encuentra desacoplado del resto de componentes.
 
 ## Despliegue
 
-docker-compose up --build
+### Requisitos
+
+-   Docker instalado
+-   Red Docker creada:
+
+``` bash
+docker network create micro_net
+```
+
+### Construcción de la imagen
+
+``` bash
+docker build -t user_service .
+```
+
+### Ejecución del contenedor
+
+``` bash
+docker run -d --name user_service --network micro_net -p 3000:3000 -p 50051:50051 user_service
+```
+
+## Endpoints
+
+-   POST /users
+-   GET /users
+
+## Ejemplos de uso
+
+``` bash
+curl -X POST http://localhost:4001/users -H "Content-Type: application/json" -d '{"name":"Juan","email":"juan@test.com","password":"123456","role":"user"}'
+```
+
+## Flujo dentro del sistema
+
+Recibe solicitudes desde el API Gateway y gestiona la persistencia de
+usuarios.
